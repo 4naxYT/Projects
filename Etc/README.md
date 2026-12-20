@@ -11,3 +11,5 @@ How to use:
 ## 2. Chome_Bomb.html
 > Open to delete 90% of your RAM in less than a minute
 
+## 3. `Win + D`
+> better than `alt + f4`

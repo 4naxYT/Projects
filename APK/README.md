@@ -16,3 +16,5 @@ Includes :
 - `Tap-draw` for drawing `1Px` eyes / other things
 - Dense Line Creation for continuous drawing
 
+## Voice Transcriptor
+> W.I.P, Not finished Yet...
